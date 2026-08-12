@@ -1,1 +1,61 @@
+body {
+    max-width: 100vw;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
 
+header {
+    background-color: #90EE90; /* Verde Claro */
+    color: #D32F2F; /* Vermelho */
+    text-align: center;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+main {
+    background-color: #FFFFFF;
+    color: #333333;
+    margin: 0 auto;
+    padding: 16px;
+
+    display: flex;
+    flex-wrap: wrap;
+}
+
+article {
+    display: flex;
+
+    border: 2px solid #D32F2F; /* Borda Vermelha */
+    background-color: #F4FAF4; /* Leve tom verde bem claro para o fundo do card */
+
+    margin: 16px;
+    gap: 16px;
+    padding: 16px;
+
+    flex: 1 1 25%;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+}
+
+.artigo-autor {
+    font-weight: bold;
+    color: #D32F2F; /* Vermelho */
+}
+
+button {
+    background-color: #90EE90; /* Verde Claro */
+    border: 1px solid #D32F2F; /* Vermelho */
+    color: #D32F2F;
+    padding: 6px 12px;
+    cursor: pointer;
+    border-radius: 4px;
+    margin: 2px;
+}
